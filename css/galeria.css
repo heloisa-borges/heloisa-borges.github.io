@@ -104,5 +104,5 @@ header.nav.nav--anima{transition:transform .3s ease}
 
 /* Fim dos projetos (cases): faixa de encerramento do site com o botão padrão "Ver outros projetos",
    igual em todos os cases, entre o conteúdo e o rodapé */
-.fim-projeto{background:var(--cor-carvao);border-top:1px solid var(--cor-linha);padding:72px 24px;display:flex;justify-content:center}
-@media (max-width:720px){.fim-projeto{padding:56px 24px}}
+.fim-projeto{background:var(--cor-carvao);border-top:1px solid var(--cor-linha);padding:48px 24px;display:flex;justify-content:center}
+@media (max-width:720px){.fim-projeto{padding:40px 24px}}
