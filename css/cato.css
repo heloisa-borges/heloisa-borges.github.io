@@ -67,13 +67,12 @@
 .c-versoes{display:flex;justify-content:center;align-items:center;gap:120px;list-style:none;margin:0;padding:30px 0;min-height:240px;box-sizing:border-box;background:var(--c-creme)}
 .c-versoes img{width:260px;height:auto}
 
-/* Padrões em faixas diagonais: em telas maiores aparecem mais faixas, o logo mantém o tamanho */
-.faixas{--faixa:calc(var(--prancha)*.2083);--giro:-16deg;position:relative;overflow:hidden;height:calc(var(--prancha)*.3275);background:var(--c-creme)}
+/* Padrões em faixas diagonais (faixa de ponta a ponta, sem o logo) */
+.faixas{--faixa:calc(var(--prancha)*.2083);--giro:-16deg;position:relative;overflow:hidden;height:calc(var(--prancha)*.1769);background:var(--c-creme)}
 .faixas__campo{position:absolute;left:50%;top:50%;width:calc(var(--faixa)*28);height:max(2600px,190vw);display:flex;transform:translate(-50%,-50%) rotate(var(--giro))}
 .faixa{flex:0 0 var(--faixa);background-repeat:repeat}
 .faixa--t{background-size:calc(var(--faixa)*1.54) auto;background-position:calc(var(--o)*-1) 50%}
 .faixa--p{background-size:calc(var(--faixa)*.2845) auto;background-position:0 var(--o)}
-.faixas__logo{position:absolute;left:50%;top:50%;width:calc(var(--prancha)*.361);transform:translate(-50%,-50%);filter:drop-shadow(0 26px 22px rgba(94,50,26,.32))}
 
 /* Construção do logo: logotipo + forma = logo */
 .c-construcao{display:flex;align-items:center;justify-content:space-between;width:min(1000px,100% - 48px);margin-inline:auto;padding:30px 0;box-sizing:border-box}
@@ -147,12 +146,13 @@
   .c-fundos{grid-template-columns:1fr}
   .c-fundos li{height:200px}
   .c-fundos img{width:112px}
-  .c-versoes{flex-direction:column;gap:28px;padding:32px 0}
-  .c-versoes img{width:200px}
-  .faixas{--faixa:206px;height:420px}
-  .faixas__logo{width:304px}
-  .c-construcao{flex-direction:column;gap:4px;padding:32px 0}
-  .c-construcao__logotipo{margin:20px 0}
+  .c-versoes{gap:28px;padding:32px 0;min-height:0}
+  .c-versoes img{width:88px}
+  .faixas{--faixa:30vw;height:24.1vw}
+  .c-construcao{justify-content:center;gap:4px;padding:32px 0}
+  .c-construcao__logotipo{width:45px;margin:0 4px}
+  .c-construcao__forma{width:82px}
+  .c-construcao__sinal{font-size:20px;padding:10px 13px}
   .comb{grid-template-columns:1fr 1fr}
   .comb__cel{background-size:62px auto}
   .cores{grid-template-columns:1fr;gap:12px}

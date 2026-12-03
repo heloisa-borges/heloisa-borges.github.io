@@ -73,11 +73,11 @@
 (function(){
   var btn = document.querySelector('.topo-btn'), area = document.querySelector('.topo-area'); if (!btn || !area) return;
   var prog = btn.querySelector('.prog'), C = 2 * Math.PI * 24; prog.style.strokeDasharray = C;
-  var cab = document.querySelector('#galeria .cabecalho, #case .cabecalho') || document.querySelector('.hero'), card = document.querySelector('.trabalho');
+  var cab = document.querySelector('#galeria .cabecalho, #case .cabecalho, .c-cab') || document.querySelector('.hero'), card = document.querySelector('.trabalho');
   // borda direita do conteúdo: o card da galeria ou, na página principal, a coluna de texto
   function direita(){
     if (card) return card.getBoundingClientRect().right;
-    var col = document.querySelector('main .inner'); if (!col) return document.documentElement.clientWidth;
+    var col = document.querySelector('main .inner') || document.querySelector('main .col'); if (!col) return document.documentElement.clientWidth;
     return col.getBoundingClientRect().right - (parseFloat(getComputedStyle(col).paddingRight) || 0);
   }
   var ultimo = window.scrollY, parado, pendente = false;
@@ -90,7 +90,9 @@
     // sempre a pelo menos 24px da borda direita
     var centro = (sobra - largura) / 2;
     var dir = Math.max(24, Math.round(sobra - largura - Math.min(20, centro)));
-    area.style.right = dir + 'px';
+    // a área fica dentro do main; se ele for mais estreito que a tela (prancha de 1600px do CATO), desconta a sobra
+    var pai = area.offsetParent, foraPai = pai ? vw - pai.getBoundingClientRect().right : 0;
+    area.style.right = Math.round(dir - Math.max(0, foraPai)) + 'px';
     sobrepoe = sobra - largura - dir < 0; // o botão invade o conteúdo
     return compacto;
   }
