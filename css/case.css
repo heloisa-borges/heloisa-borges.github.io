@@ -672,3 +672,8 @@ html.zoom-aberto{overflow:hidden}
 .zoom__dica--toque{display:none}
 @media (hover:none),(pointer:coarse){.zoom__dica--mouse{display:none}.zoom__dica--toque{display:inline}}
 @media (max-width:720px){.zoom__dica{top:30px;padding:0 72px 0 16px;text-align:left}.zoom__barra{bottom:20px}}
+
+/* Lupa da legenda: no canto inferior direito do desenho (computador) e dentro da área visível (celular) */
+.legenda__quadro{position:relative}
+.case__universo .legenda .legenda__quadro .ampliar{right:-8px;bottom:-4px}
+@media (max-width:720px){.case__universo .legenda .legenda__quadro .ampliar{right:16px;bottom:12px}}
