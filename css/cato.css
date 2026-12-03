@@ -109,7 +109,7 @@
 .fonte__pesos{margin:0;display:flex;flex-wrap:wrap;gap:6px 18px;font:16px/1.25 var(--c-fonte);color:var(--c-marrom)}
 
 /* Aplicações: faixa marrom com o padrão suave */
-.c-aplic{padding:80px 0;background:var(--c-marrom) url(../img/cato/padroes/t-marrom-marrom14-a.webp) -120px 50%/188px auto repeat}
+.c-aplic{padding:80px 0;background:var(--c-marrom) url(../img/cato/padroes/t-marrom-marrom14-a.webp) 88px 31px/505.6px auto repeat} /* como no Figma: padrão a 104%, bege a 14% */
 .c-aplic .c-titulo{color:var(--c-creme)}
 .c-aplic .c-titulo::after{background:var(--c-creme)}
 .c-linha{display:grid}
@@ -160,7 +160,7 @@
   .fonte__aa{font-size:78px}
   .fonte--chango .fonte__alfa{font-size:11px}
   .fonte__alfa{font-size:14px}
-  .c-aplic{padding:48px 0}
+  .c-aplic{padding:48px 0;background-size:298.7px auto;background-position:76px 5px}
   .c-linha--1,.c-linha--2{grid-template-columns:1fr}
   .c-linha--2 img{aspect-ratio:390/301}
   .c-vasilha{height:300px;object-fit:cover}
