@@ -1,0 +1,174 @@
+/* =========================================================
+   Case · Identidade visual CATO
+   Segue a versão "Case · Identidade Visual CATO (1600)" do Figma:
+   prancha de no máximo 1600px; menu e rodapé ocupam a tela toda.
+   No celular segue a versão "(celular 390)".
+   ========================================================= */
+.cato{--prancha:min(100vw,1600px);
+  --c-laranja:#E79000; --c-azul:#9BC7E0; --c-verde:#87B442;
+  --c-creme:#FDFCF1; --c-bege:#E5C198; --c-marrom:#5E321A; --c-marrom-2:#7A5640; --c-branco:#FFFFFF;
+  --c-fonte:Montserrat,"Helvetica Neue",Arial,sans-serif;
+  --c-fonte-titulo:Chango,Montserrat,sans-serif;
+  --c-sombra:0 1px 2px rgba(94,50,26,.08),0 12px 28px rgba(94,50,26,.28);
+  --lado:clamp(24px,calc((var(--prancha) - 1000px)/2),300px);
+}
+.cato main{max-width:1600px;margin-inline:auto;overflow:clip;position:relative;background:var(--c-creme);color:var(--c-marrom);font-family:var(--c-fonte)}
+.cato main img{display:block;max-width:100%}
+.cato .col{width:min(1000px,100% - 48px);margin-inline:auto}
+
+/* Cabeçalho do case: azul, textos em marrom */
+.c-cab{background:var(--c-azul);padding:32px 0 56px}
+.c-cab .col{display:grid;gap:22px;justify-items:start}
+.c-cab .voltar{display:inline-flex;align-items:center;gap:8px;color:var(--c-marrom);font:500 12px/1 var(--fonte-texto,"DM Sans",sans-serif);letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:6px 0}
+.c-cab .voltar svg{width:14px;height:14px}
+.c-cab .voltar:focus-visible{outline:2px solid var(--c-marrom);outline-offset:4px}
+.c-cab__rotulo{font:400 14px/1.3 "DM Sans",sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--c-marrom)}
+.c-cab__titulo{margin:0;font:400 56px/1 "Cormorant Garamond",serif;color:var(--c-marrom)}
+.c-cab__titulo span{font-style:italic}
+.c-cab__intro{margin:0;max-width:620px;font:400 16px/1.6 "DM Sans",sans-serif;color:var(--c-marrom)}
+.c-cab__tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.c-cab__tags li{padding:6px 10px;font:400 13px/1.4 "DM Mono",monospace;color:var(--c-marrom);background:rgba(253,252,241,.35);border:1px solid rgba(94,50,26,.45)}
+
+/* Foto de topo: o fundo branco começa na metade da foto */
+.c-foto{position:relative;isolation:isolate;background:var(--c-azul)}
+.c-foto::before{content:"";position:absolute;left:0;right:0;top:50%;bottom:0;background:var(--c-branco);border-radius:40px 40px 0 0;z-index:-1}
+.c-foto__img{margin:0 auto;width:min(1020px,100% - 48px);box-shadow:0 2px 6px rgba(94,50,26,.10),0 34px 60px -22px rgba(94,50,26,.45)}
+.c-foto__img img{width:100%;height:auto}
+
+/* Sobre o projeto */
+.c-sobre{background:var(--c-branco);padding:44px 0 72px}
+.c-sobre .col{display:grid;gap:12px}
+.c-rotulo{margin:0;font:700 11px/1.2 var(--c-fonte);letter-spacing:.16em;text-transform:uppercase;color:var(--c-laranja)}
+.c-sobre__texto{margin:0;max-width:640px;font:400 18px/1.7 var(--c-fonte);color:var(--c-marrom)}
+
+/* Divisória: faixa de cores */
+.c-divisoria{height:20px;background:repeating-linear-gradient(90deg,var(--c-laranja) 0 90px,var(--c-azul) 90px 180px,var(--c-verde) 180px 270px)}
+
+/* Blocos com título */
+.c-bloco{padding:80px 0}
+.c-bloco--creme{background:var(--c-creme)}
+.c-bloco--branco{background:var(--c-branco)}
+.c-bloco .col{display:grid;gap:28px}
+.c-titulo{margin:0;font:400 34px/1.2 var(--c-fonte-titulo);color:var(--c-marrom)}
+.c-titulo::after{content:"";display:block;width:36px;height:4px;margin-top:16px;background:var(--c-laranja)}
+
+/* Logo */
+.c-bloco:first-of-type{}
+.c-logo{padding:72px;display:grid;place-items:center}
+.c-logo img{width:780px;height:auto}
+.c-bloco--creme:has(.c-logo){padding-bottom:80px}
+.c-bloco--creme:has(.c-logo) .col{gap:0}
+
+.c-fundos{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:0;padding:0}
+.c-fundos li{height:260px;display:grid;place-items:center}
+.c-fundos img{width:181px;height:auto}
+.c-fundos--laranja{background:var(--c-laranja)}.c-fundos--azul{background:var(--c-azul)}.c-fundos--verde{background:var(--c-verde)}
+
+.c-versoes{display:flex;justify-content:center;align-items:center;gap:120px;list-style:none;margin:0;padding:30px 0;min-height:240px;box-sizing:border-box;background:var(--c-creme)}
+.c-versoes img{width:260px;height:auto}
+
+/* Padrões em faixas diagonais: em telas maiores aparecem mais faixas, o logo mantém o tamanho */
+.faixas{--faixa:calc(var(--prancha)*.2083);--giro:-16deg;position:relative;overflow:hidden;height:calc(var(--prancha)*.3275);background:var(--c-creme)}
+.faixas__campo{position:absolute;left:50%;top:50%;width:calc(var(--faixa)*28);height:max(2600px,190vw);display:flex;transform:translate(-50%,-50%) rotate(var(--giro))}
+.faixa{flex:0 0 var(--faixa);background-repeat:repeat}
+.faixa--t{background-size:calc(var(--faixa)*1.54) auto;background-position:calc(var(--o)*-1) 50%}
+.faixa--p{background-size:calc(var(--faixa)*.2845) auto;background-position:0 var(--o)}
+.faixas__logo{position:absolute;left:50%;top:50%;width:calc(var(--prancha)*.361);transform:translate(-50%,-50%);filter:drop-shadow(0 26px 22px rgba(94,50,26,.32))}
+
+/* Construção do logo: logotipo + forma = logo */
+.c-construcao{display:flex;align-items:center;justify-content:space-between;width:min(1000px,100% - 48px);margin-inline:auto;padding:30px 0;box-sizing:border-box}
+.c-construcao__logotipo{width:181px;margin-left:20px}
+.c-construcao__forma{width:200px;filter:drop-shadow(0 1px 2px rgba(94,50,26,.08)) drop-shadow(0 12px 14px rgba(94,50,26,.2))}
+.c-construcao__sinal{font:400 40px/1 var(--c-fonte-titulo);color:var(--c-marrom);padding:10px}
+
+/* Combinações de cor com o padrão */
+.comb{display:grid;grid-template-columns:repeat(3,1fr);list-style:none;margin:0;padding:0}
+.comb__cel{aspect-ratio:533/325;display:grid;place-items:center;background-repeat:repeat;background-size:calc(var(--prancha)*.106) auto}
+.comb--laranja{background-color:var(--c-laranja)}.comb--azul{background-color:var(--c-azul)}.comb--verde{background-color:var(--c-verde)}
+.comb--marrom{background-color:var(--c-marrom)}.comb--bege{background-color:var(--c-bege)}.comb--creme{background-color:var(--c-creme)}
+.comb__logo{position:relative;width:50%;display:grid;place-items:center}
+.comb__logo img:first-child{width:100%;height:auto;filter:drop-shadow(0 1px 1px rgba(0,0,0,.08)) drop-shadow(0 12px 14px rgba(0,0,0,.28))}
+.comb__logo img+img{position:absolute;width:52%;height:auto}
+
+/* Cores */
+.cores{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;list-style:none;margin:0;padding:0}
+.cores+.cores{margin-top:0}
+.cor{padding:20px;display:grid;gap:16px;align-content:start}
+.cor img{width:254px;height:161px;object-fit:contain;object-position:left center}
+.cor__nome{margin:0;font:700 16px/1.25 var(--c-fonte);color:var(--c-marrom)}
+.cor__cod{margin:4px 0 0;font:400 16px/1.6 var(--c-fonte);color:var(--c-marrom-2)}
+
+/* Tipografia */
+.fontes{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fonte{padding:40px;display:grid;gap:14px;align-content:start}
+.fonte__nome{margin:0;font:700 20px/1.2 var(--c-fonte);color:var(--c-marrom)}
+.fonte__aa{margin:0;font-size:112px;line-height:1;color:var(--c-marrom)}
+.fonte--chango .fonte__aa,.fonte--chango .fonte__alfa{font-family:var(--c-fonte-titulo)}
+.fonte--chango .fonte__alfa{font-size:13px;line-height:1.6}
+.fonte--montserrat .fonte__aa{font-family:var(--c-fonte);font-weight:400}
+.fonte__alfa{margin:0;font:400 16px/1.6 var(--c-fonte);color:var(--c-marrom-2);letter-spacing:.02em}
+.fonte__pesos{margin:0;display:flex;flex-wrap:wrap;gap:6px 18px;font:16px/1.25 var(--c-fonte);color:var(--c-marrom)}
+
+/* Aplicações: faixa marrom com o padrão suave */
+.c-aplic{padding:80px 0;background:var(--c-marrom) url(../img/cato/padroes/t-marrom-marrom14-a.webp) -120px 50%/188px auto repeat}
+.c-aplic .c-titulo{color:var(--c-creme)}
+.c-aplic .c-titulo::after{background:var(--c-creme)}
+.c-linha{display:grid}
+.c-linha img{width:100%;height:100%;object-fit:cover}
+.c-linha--1{grid-template-columns:1000fr 600fr}
+.c-linha--1 img{aspect-ratio:auto;height:auto}
+.c-linha--2{grid-template-columns:repeat(3,1fr)}
+.c-linha--2 img{aspect-ratio:533/411}
+.c-vasilha{width:100%;height:auto}
+
+/* Coleira sobre o padrão de patinhas (última imagem, com o botão) */
+.c-coleira{position:relative;overflow:hidden;aspect-ratio:1600/703;background:var(--c-creme) url(../img/cato/padroes/p-creme-bege.svg) -4.4% 0/9.09% auto repeat}
+.c-coleira__tela{position:absolute;inset:0}
+.c-coleira__tela img{position:absolute;transform-origin:0 0;height:auto}
+.c-coleira__forma{left:16.875%;top:7.4%;width:62%;transform:rotate(-6deg)}
+.c-coleira__img{left:20.56%;top:32.86%;width:56%;transform:rotate(-7deg);filter:drop-shadow(0 28px 30px rgba(94,50,26,.28))}
+.c-coleira__gravacao{left:58.19%;top:76.53%;width:7.69%;transform:rotate(-15deg);opacity:.8}
+.c-botao{position:absolute;left:50%;bottom:6.8%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:10px;padding:14px 22px;background:var(--c-marrom);color:var(--c-creme);font:600 14px/1.2 var(--c-fonte);text-decoration:none;box-shadow:0 10px 24px rgba(94,50,26,.25);transition:background .2s}
+.c-botao svg{width:14px;height:14px}
+.c-botao:hover{background:#4A2714}
+.c-botao:focus-visible{outline:2px solid var(--c-marrom);outline-offset:4px}
+
+/* ===== Celular: segue a versão "(celular 390)" do Figma ===== */
+@media (max-width:720px){
+  .c-cab{padding:24px 0 40px}
+  .c-cab .col{gap:16px}
+  .c-cab__titulo{font-size:40px}
+  .c-cab__intro{font-size:15px}
+  .c-sobre{padding:32px 0 48px}
+  .c-sobre__texto{font-size:16px}
+  .c-bloco{padding:56px 0}
+  .c-logo{padding:32px 20px 24px}
+  .c-bloco--creme:has(.c-logo){padding-bottom:40px}
+  .c-fundos{grid-template-columns:1fr}
+  .c-fundos li{height:200px}
+  .c-fundos img{width:112px}
+  .c-versoes{flex-direction:column;gap:28px;padding:32px 0}
+  .c-versoes img{width:200px}
+  .faixas{--faixa:206px;height:420px}
+  .faixas__logo{width:304px}
+  .c-construcao{flex-direction:column;gap:4px;padding:32px 0}
+  .c-construcao__logotipo{margin:20px 0}
+  .comb{grid-template-columns:1fr 1fr}
+  .comb__cel{background-size:62px auto}
+  .cores{grid-template-columns:1fr;gap:12px}
+  .cores+.cores{margin-top:-8px}
+  .cor{grid-template-columns:96px 1fr;align-items:center;padding:12px}
+  .cor img{width:96px;height:61px}
+  .fontes{grid-template-columns:1fr;gap:16px}
+  .fonte{padding:24px}
+  .fonte__aa{font-size:78px}
+  .fonte--chango .fonte__alfa{font-size:11px}
+  .fonte__alfa{font-size:14px}
+  .c-aplic{padding:48px 0}
+  .c-linha--1,.c-linha--2{grid-template-columns:1fr}
+  .c-linha--2 img{aspect-ratio:390/301}
+  .c-vasilha{height:300px;object-fit:cover}
+  .c-coleira{aspect-ratio:auto;height:420px;background-size:61px auto;background-position:-71px 60px}
+  .c-coleira__tela{inset:auto;left:50%;top:58px;width:672px;height:295px;transform:translateX(-50%)}
+  .c-botao{left:24px;bottom:24px;transform:none}
+}
