@@ -52,7 +52,7 @@ nav a:hover{color:var(--cor-ciano)} /* hover do menu: texto em ciano */
 .bz-selected{fill:var(--cor-ciano);stroke-opacity:1}
 /* celular: sem o desenho da caneta Bézier e da proporção áurea (e sem o brilho da grade, que só acende com o mouse) */
 @media (max-width:720px){.bezier,.hero__luz{display:none}}
-.hero .inner{position:relative;padding-block:80px 120px;display:grid;gap:32px}
+.hero .inner{position:relative;padding-block:80px 88px;display:grid;gap:32px}
 .hero .display{font-size:clamp(3rem,8vw,6.2rem)}
 .hero .display em{font-style:italic;color:var(--cor-ciano)}
 .roles{display:flex;flex-wrap:wrap;gap:8px}
@@ -71,7 +71,7 @@ nav a:hover{color:var(--cor-ciano)} /* hover do menu: texto em ciano */
 /* seções */
 section.block{border-top:1px solid var(--cor-linha)}
 #sobre{border-top:0;position:relative} /* sem divisão: a curva do topo vaza para o Sobre e passa por trás do texto */
-section.block>.inner{padding-block:128px;display:grid;gap:64px}
+section.block>.inner{padding-block:88px;display:grid;gap:64px}
 
 /* sobre */
 /* Teste: no Sobre, título em DM Sans e subtítulo em Cormorant Garamond */
@@ -190,8 +190,8 @@ footer .inner{padding-block:32px;border-top:1px solid var(--cor-linha);display:f
 /* ficha tipográfica */
 @media (max-width:720px){
   nav ul{gap:18px}
-  section.block>.inner{padding-block:88px;gap:48px}
-  .hero .inner{padding-block:56px 80px}
+  section.block>.inner{padding-block:48px;gap:48px}
+  .hero .inner{padding-block:56px 48px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
@@ -349,3 +349,17 @@ footer.rodape .inner{padding-block:0;min-height:86.8px;align-content:center}
 .projeto__tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:auto 28px 28px}
 .projeto__resumo:has(+.projeto__tags){margin-bottom:20px}
 @media (max-width:720px){.projeto__tags{margin:auto 20px 22px}.projeto__resumo:has(+.projeto__tags){margin-bottom:18px}}
+
+/* V3 · Cards de projeto horizontais e compactos (computador): informações à esquerda, foto 4:3 de 320 × 240 à direita.
+   No celular continuam empilhados (foto em cima, texto embaixo). */
+@media (min-width:721px){
+  .projetos{grid-template-columns:minmax(0,1fr);gap:24px}
+  .projeto__link{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-rows:auto auto auto auto;align-content:center}
+  .projeto__imagem{grid-column:2;grid-row:1 / span 4;width:320px;aspect-ratio:auto;min-height:240px;align-self:stretch;border-bottom:0;border-left:1px solid var(--cor-linha)} /* 4:3 (320 × 240); se o texto ficar mais alto, a foto acompanha */
+  .projeto__imagem img{width:100%;height:100%;object-fit:cover}
+  .projeto__meta,.projeto__topo,.projeto__resumo,.projeto__tags{grid-column:1}
+  .projeto__meta,.projeto__topo,.projeto__resumo{margin-left:32px;margin-right:32px}
+  .projeto__meta{margin-top:24px;margin-bottom:.5rem}
+  .projeto__resumo,.projeto__resumo:has(+.projeto__tags){margin-bottom:0}
+  .projeto__tags{margin:16px 32px 24px;align-self:start;align-items:flex-start}
+}

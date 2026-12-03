@@ -106,3 +106,6 @@ header.nav.nav--anima{transition:transform .3s ease}
    igual em todos os cases, entre o conteúdo e o rodapé */
 .fim-projeto{background:var(--cor-carvao);border-top:1px solid var(--cor-linha);padding:48px 24px;display:flex;justify-content:center}
 @media (max-width:720px){.fim-projeto{padding:40px 24px}}
+
+/* Prancha dos cases: conteúdo e faixas de fundo param em 1600px; menu e rodapé ocupam a tela toda */
+.prancha main{max-width:1600px;margin-inline:auto;overflow:clip;position:relative}

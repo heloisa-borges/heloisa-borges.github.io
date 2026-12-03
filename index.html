@@ -73,7 +73,7 @@ nav a:hover{color:var(--cor-ciano)} /* hover do menu: texto em ciano */
 .bz-tag text{font-family:var(--fonte-mono);font-size:12px;fill:var(--cor-texto-suave);letter-spacing:.04em}
 /* celular: sem o desenho da caneta Bézier e da proporção áurea (e sem o brilho da grade, que só acende com o mouse) */
 @media (max-width:720px){.bezier,.hero__luz{display:none}}
-.hero .inner{position:relative;padding-block:60px 120px;display:grid;gap:32px}
+.hero .inner{position:relative;padding-block:60px 88px;display:grid;gap:32px}
 .hero .display{font-size:clamp(3rem,8vw,6.2rem)}
 .hero .display em{font-style:italic;color:var(--cor-ciano)}
 .roles{display:flex;flex-wrap:wrap;gap:8px}
@@ -92,7 +92,7 @@ nav a:hover{color:var(--cor-ciano)} /* hover do menu: texto em ciano */
 /* seções */
 section.block{border-top:1px solid var(--cor-linha)}
 #sobre{border-top:0;position:relative} /* sem divisão: a curva do topo vaza para o Sobre e passa por trás do texto */
-section.block>.inner{padding-block:128px;display:grid;gap:64px}
+section.block>.inner{padding-block:88px;display:grid;gap:64px}
 .sec-head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
 
 /* sobre */
@@ -281,8 +281,8 @@ footer .inner{padding-block:32px;border-top:1px solid var(--cor-linha);display:f
   .projects{grid-template-columns:minmax(0,1fr)}
   .row{grid-template-columns:minmax(0,1fr);gap:6px}
   nav ul{gap:18px}
-  section.block>.inner{padding-block:88px;gap:48px}
-  .hero .inner{padding-block:44px 80px}
+  section.block>.inner{padding-block:48px;gap:48px}
+  .hero .inner{padding-block:44px 48px}
   .contact .inner{padding-block:104px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -535,6 +535,19 @@ header.nav nav{margin-left:auto}
   .tema::before{display:none}
   header.nav nav{order:3;flex-basis:100%;margin-left:0}
 }
+/* V3 · Cards de projeto horizontais e compactos (computador): informações à esquerda, foto 4:3 de 320 × 240 à direita.
+   No celular continuam empilhados (foto em cima, texto embaixo). */
+@media (min-width:721px){
+  .projetos{grid-template-columns:minmax(0,1fr);gap:24px}
+  .projeto__link{display:grid;grid-template-columns:minmax(0,1fr) 320px;grid-template-rows:auto auto auto auto;align-content:center}
+  .projeto__imagem{grid-column:2;grid-row:1 / span 4;width:320px;aspect-ratio:auto;min-height:240px;align-self:stretch;border-bottom:0;border-left:1px solid var(--cor-linha)} /* 4:3 (320 × 240); se o texto ficar mais alto, a foto acompanha */
+  .projeto__imagem img{width:100%;height:100%;object-fit:cover}
+  .projeto__meta,.projeto__topo,.projeto__resumo,.projeto__tags{grid-column:1}
+  .projeto__meta,.projeto__topo,.projeto__resumo{margin-left:32px;margin-right:32px}
+  .projeto__meta{margin-top:24px;margin-bottom:.5rem}
+  .projeto__resumo,.projeto__resumo:has(+.projeto__tags){margin-bottom:0}
+  .projeto__tags{margin:16px 32px 24px;align-self:start;align-items:flex-start}
+}
 </style>
 </head>
 <body>
@@ -692,7 +705,7 @@ header.nav nav{margin-left:auto}
       <div class="projetos">
           <article class="projeto" data-area="marca">
             <a class="projeto__link" href="cato-identidade.html">
-              <div class="projeto__imagem"><img src="img/cato/capa-800.webp" srcset="img/cato/capa-800.webp 800w, img/cato/capa-1600.webp 1600w" sizes="(max-width:720px) 100vw, 490px" width="800" height="600" alt="Logo da CATO sobre a forma verde, com um cachorro e um gato, em fundo laranja com o padrão tipográfico" loading="lazy" decoding="async"></div>
+              <div class="projeto__imagem"><img src="img/cato/capa-800.webp" srcset="img/cato/capa-800.webp 800w, img/cato/capa-1600.webp 1600w" sizes="(max-width:720px) 100vw, 320px" width="800" height="600" alt="Logo da CATO sobre a forma verde, com um cachorro e um gato, em fundo laranja com o padrão tipográfico" loading="lazy" decoding="async"></div>
               <div class="projeto__meta"><span class="projeto__area">Branding &amp; Visual Design</span></div>
               <div class="projeto__topo"><h3 class="projeto__titulo">Identidade Visual CATO</h3><svg class="projeto__seta" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
               <p class="projeto__resumo">Identidade visual para um abrigo de cães e gatos do Distrito Federal: logo, cores, tipografia e aplicações.</p>
@@ -710,7 +723,7 @@ header.nav nav{margin-left:auto}
           </article>
           <article class="projeto" data-area="ux">
             <a class="projeto__link" href="mapeamento-visual.html">
-              <div class="projeto__imagem"><img src="img/mapeamento/capa-800.webp" srcset="img/mapeamento/capa-800.webp 800w, img/mapeamento/capa-1600.webp 1600w" sizes="(max-width:720px) 100vw, 490px" width="800" height="600" alt="Notebook mostrando o fluxograma do mapeamento visual, com as raias do usuário e da empresa" loading="lazy" decoding="async"></div>
+              <div class="projeto__imagem"><img src="img/mapeamento/capa-800.webp" srcset="img/mapeamento/capa-800.webp 800w, img/mapeamento/capa-1600.webp 1600w" sizes="(max-width:720px) 100vw, 320px" width="800" height="600" alt="Notebook mostrando o fluxograma do mapeamento visual, com as raias do usuário e da empresa" loading="lazy" decoding="async"></div>
               <div class="projeto__meta"><span class="projeto__area">UX/UI &amp; Service Design</span></div>
               <div class="projeto__topo"><h3 class="projeto__titulo">Mapeamento Visual de Produtos</h3><svg class="projeto__seta" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
               <p class="projeto__resumo">Um padrão visual para mapear produtos que virou referência na empresa: 8 produtos mapeados e ao menos 3 riscos encontrados em cada um.</p>
