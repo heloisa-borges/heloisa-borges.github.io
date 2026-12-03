@@ -120,17 +120,13 @@
 .c-linha--2 img{aspect-ratio:533/411}
 .c-vasilha{width:100%;height:auto}
 
-/* Coleira sobre o padrão de patinhas (última imagem, com o botão) */
+/* Coleira sobre o padrão de patinhas (última imagem) */
 .c-coleira{position:relative;overflow:hidden;aspect-ratio:1600/703;background:var(--c-creme) url(../img/cato/padroes/p-creme-bege.svg) -4.4% 0/9.09% auto repeat}
 .c-coleira__tela{position:absolute;inset:0}
 .c-coleira__tela img{position:absolute;transform-origin:0 0;height:auto}
 .c-coleira__forma{left:16.875%;top:7.4%;width:62%;transform:rotate(-6deg)}
 .c-coleira__img{left:20.56%;top:32.86%;width:56%;transform:rotate(-7deg);filter:drop-shadow(0 28px 30px rgba(94,50,26,.28))}
 .c-coleira__gravacao{left:58.19%;top:76.53%;width:7.69%;transform:rotate(-15deg);opacity:.8}
-.c-botao{position:absolute;left:50%;bottom:6.8%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:10px;padding:14px 22px;background:var(--c-marrom);color:var(--c-creme);font:600 14px/1.2 var(--c-fonte);text-decoration:none;box-shadow:0 10px 24px rgba(94,50,26,.25);transition:background .2s}
-.c-botao svg{width:14px;height:14px}
-.c-botao:hover{background:#4A2714}
-.c-botao:focus-visible{outline:2px solid var(--c-marrom);outline-offset:4px}
 
 /* ===== Celular: segue a versão "(celular 390)" do Figma ===== */
 @media (max-width:720px){
@@ -170,5 +166,4 @@
   .c-vasilha{height:300px;object-fit:cover}
   .c-coleira{aspect-ratio:auto;height:420px;background-size:61px auto;background-position:-71px 60px}
   .c-coleira__tela{inset:auto;left:50%;top:58px;width:672px;height:295px;transform:translateX(-50%)}
-  .c-botao{left:24px;bottom:24px;transform:none}
 }
