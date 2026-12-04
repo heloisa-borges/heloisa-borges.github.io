@@ -138,6 +138,11 @@ footer .inner{padding-block:32px;border-top:1px solid var(--cor-linha);display:f
 .btn-icone:hover{color:var(--cor-ciano-hover)}
 @media (max-width:380px){.contato__botoes{column-gap:8px}.btn-icone{margin-right:-54px}} /* celulares de 360 px: tudo numa linha só, com o ícone dentro da tela */
 @media (max-width:340px){.btn-icone{margin-right:0}} /* telas muito estreitas (320 px): o ícone desce para a linha de baixo, centralizado, em vez de passar da borda */
+/* Contato · segunda linha: WhatsApp e Marcar reunião (Calendly), só com ícone, em círculos com contorno */
+.contato__botoes .quebra{flex-basis:100%;height:0}
+.btn-redondo{width:46px;height:46px;padding:0;justify-content:center;border-radius:50%;color:var(--cor-ciano);box-shadow:inset 0 0 0 1px var(--cor-linha)}
+.btn-redondo svg{width:20px;height:20px;display:block;flex:none}
+.btn-redondo:hover{box-shadow:inset 0 0 0 1px var(--cor-ciano)}
 .rodape .inner{padding-block:32px;border-top:1px solid var(--cor-linha);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
 .rodape__logo{font-family:var(--fonte-titulo);font-weight:600;font-size:1.3rem}
 .rodape__logo span{color:var(--cor-ciano)}
