@@ -676,4 +676,8 @@ html.zoom-aberto{overflow:hidden}
 /* Lupa da legenda: no canto inferior direito do desenho (computador) e dentro da área visível (celular) */
 .legenda__quadro{position:relative}
 .case__universo .legenda .legenda__quadro .ampliar{right:-8px;bottom:-4px}
-@media (max-width:720px){.case__universo .legenda .legenda__quadro .ampliar{right:16px;bottom:12px}}
+/* Celular: o mini fluxo é cortado na margem do card, como o fluxograma de cima; a lupa fica alinhada com a de cima */
+@media (max-width:720px){
+  .case__universo .legenda .legenda__desenho{margin:0 0 24px -8px;padding:14px 0 4px 8px}
+  .case__universo .legenda .legenda__quadro .ampliar{right:0;bottom:4px}
+}
