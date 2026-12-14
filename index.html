@@ -77,6 +77,8 @@ nav a:hover{color:var(--cor-ciano)} /* hover do menu: texto em ciano */
 .hero .display{font-size:clamp(3rem,8vw,6.2rem)}
 .hero .display em{font-style:italic;color:var(--cor-ciano)}
 .roles{display:flex;flex-wrap:wrap;gap:8px}
+.roles__quebra{display:none}
+@media (min-width:721px){.roles{row-gap:0;margin-block:-4px}.roles .chip{margin-block:4px}.roles__quebra{display:block;flex-basis:100%;height:0}} /* computador: Design Gráfico e Visual Design na 2ª linha */
 .chip{font-family:var(--fonte-mono);font-size:.76rem;padding:6px 10px;border:1px solid var(--cor-linha);border-radius:2px;color:var(--cor-texto);background:var(--cor-superficie)} /* mesmo fundo das tags de ferramentas */
 .hero .lead{font-size:clamp(1rem,.95rem + .25vw,1.125rem);line-height:1.65;color:var(--cor-texto);max-width:34ch;text-wrap:balance}
 .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
@@ -609,7 +611,7 @@ header.nav nav{margin-left:auto}
     </svg>
     <div class="inner">
       <h1 class="display">Olá, meu nome é<br><em style="white-space:nowrap">Heloisa Borges</em></h1>
-      <div class="roles"><span class="chip">Product Design</span><span class="chip">Service Design</span><span class="chip">Design de Experiência</span><span class="chip">Design Gráfico</span><span class="chip">Visual Design</span></div>
+      <div class="roles"><span class="chip">Product Design</span><span class="chip">Service Design</span><span class="chip">Design de Experiência</span><span class="roles__quebra" aria-hidden="true"></span><span class="chip">Design Gráfico</span><span class="chip">Visual Design</span></div>
       <p class="lead">Crio soluções visuais que equilibram estética, clareza e estratégia.</p>
       <div class="actions"><a class="btn btn-primary" href="#projetos">Ver projetos <svg class="seta" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost" href="arquivos/curriculo-heloisa-borges.pdf" target="_blank" rel="noopener" type="application/pdf" aria-label="Currículo em PDF (abre em uma nova aba)">Currículo</a></div>
       <span class="status"><i></i>Disponível para novos projetos</span>
