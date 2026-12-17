@@ -1,0 +1,93 @@
+/* Prévia · case Sistema de gestão e triagem de documentos (componentes novos) */
+.ph{position:relative;display:grid;place-items:center;text-align:center;padding:16px;border:1px solid var(--p-linha);border-radius:8px;
+ background:repeating-linear-gradient(135deg,#EEF2F3 0 14px,#E5EBED 14px 28px);color:var(--p-suave);font:600 14px/1.5 var(--fonte-case)}
+.ph small{font-weight:400;font-size:12px}
+.ph--topo{aspect-ratio:3/2;border:0;border-radius:2px}
+.ph--tela{aspect-ratio:16/10}
+.ph--larga{aspect-ratio:16/8}
+.ph__lupa{position:absolute;right:12px;bottom:12px;width:36px;height:36px;border-radius:50%;background:#fff;border:1px solid var(--p-linha);display:grid;place-items:center;color:var(--p-principal);box-shadow:0 2px 8px rgba(20,32,58,.14)}
+.ph__lupa svg{width:18px;height:18px}
+.case__links{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.btn-case{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:6px;background:var(--p-principal);color:#fff;font:600 14px/1.2 var(--fonte-case);text-decoration:none}
+.btn-case svg{width:16px;height:16px}
+.btn-case--linha{background:transparent;color:var(--p-principal);box-shadow:inset 0 0 0 1.5px var(--p-principal)}
+.resultado--links{grid-template-columns:minmax(0,1fr)!important}
+.falas{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fala{position:relative;background:var(--p-cartao);border:1px solid var(--p-linha);border-radius:8px;padding:22px 24px 22px 66px;font-size:18px;line-height:1.45;font-weight:500;color:var(--p-titulo);box-shadow:0 1px 2px rgba(20,32,58,.06)}
+.fala::before{content:"\201C";position:absolute;left:20px;top:12px;font-family:Georgia,serif;font-size:60px;line-height:1;color:var(--p-destaque)}
+.contexto__chamada{margin:12px 0 0;font-weight:500;color:var(--p-titulo)}
+.contexto__lista--4{grid-template-columns:repeat(2,calc((100% - 32px)/3))!important}
+.contexto__lista--4 .contexto__item p{margin:0;color:var(--p-titulo)}
+.objetivos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.objetivos li{display:flex;gap:14px;align-items:flex-start;background:var(--p-cartao);border:1px solid var(--p-linha);border-radius:8px;padding:20px}
+.objetivos p{margin:0;color:var(--p-titulo);font-size:16px;line-height:1.45}
+.objetivos b{font-weight:600}
+.telas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 32px}
+.tela__leg{display:flex;gap:12px;align-items:flex-start;margin:14px 0 0;color:var(--p-suave);font-size:15px;line-height:1.45}
+.tela__leg b{color:var(--p-titulo);font-weight:600}
+.tela__n{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--p-destaque);color:#1A2233;font-weight:700;font-size:12px}
+.processo__sub{margin:8px 0 0;font:600 18px/1.3 var(--fonte-case);color:var(--p-principal);display:flex;align-items:center;gap:10px}
+
+.processo__fig{margin:0}
+.processo__fig figcaption{margin-top:14px}
+.processo__fig figcaption a:not(.btn-case){display:inline-flex;gap:8px;align-items:center;font-weight:600;color:var(--p-principal);text-decoration:none}
+.processo__fig figcaption svg{width:16px;height:16px}
+.etapas--4 .etapa small{font-size:13px;opacity:.85}
+@media (max-width:720px){
+ .falas,.contexto__lista--4,.objetivos,.telas{grid-template-columns:minmax(0,1fr)!important}
+ .fala{font-size:17px;padding-left:58px}
+ .ph--larga{aspect-ratio:4/3}
+}
+.case__universo .cartoes--2 .cartao p{grid-column:1/-1}
+.case__universo .etapas.et--leve.etapas--4{grid-auto-rows:auto}
+.etapas--4.et--leve::before{display:none}
+.etapas--4.et--leve .etapa.etapa{justify-content:flex-start;padding-top:16px;padding-bottom:16px;font-size:15px}
+.etapas--4.et--leve .etapa::before{top:30px}
+.etapas--4 .etapa small{font-size:13px!important;line-height:1.45}
+
+/* Aprendizados: cáqui mais claro (ajuste do Figma) */
+.case__universo .case__bloco.case__bloco--caqui::before{background:#E8B35E}
+
+/* Telas da Solução: prints do MVP (1440 × 900, 16:10) com lupa para ampliar */
+.tela__img{position:relative;aspect-ratio:16/10;border:1px solid var(--p-linha);border-radius:8px;overflow:hidden;background:#F7F7F9}
+.tela__img img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* Imagens largas do Processo (board e protótipo), 2:1, com lupa */
+.larga__img{position:relative;aspect-ratio:2/1;border:1px solid var(--p-linha);border-radius:8px;overflow:hidden;background:#F7F7F9}
+.larga__img img{display:block;width:100%;height:100%;object-fit:cover}
+
+/* Imagens largas do Processo: a imagem inteira leva ao board no FigJam / ao MVP no Lovable; botão na parte de baixo */
+.img-link{position:absolute;inset:0;display:block;text-decoration:none}
+.img-link img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.img-link__btn{position:absolute;right:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:6px;background:var(--p-principal);color:#fff;font:600 14px/1.2 var(--fonte-case);white-space:nowrap;box-shadow:0 8px 20px -8px rgba(15,76,92,.6);transition:background .2s ease,transform .2s ease}
+.img-link__btn svg{width:16px;height:16px}
+@media (hover:hover){.img-link:hover img{transform:scale(1.02)}.img-link:hover .img-link__btn{background:#0B3A46;transform:translateY(-2px)}}
+.img-link:focus-visible{outline:none}
+.img-link:focus-visible .img-link__btn{outline:2px solid #fff;outline-offset:2px;box-shadow:0 0 0 4px var(--p-principal)}
+@media (max-width:720px){.img-link__btn{right:12px;bottom:12px;padding:9px 14px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.img-link img,.img-link__btn{transition:none}}
+
+/* Pesquisa e Análise: linha do tempo vertical (número, título e texto; a 04 em azul-petróleo) */
+.linha{list-style:none;margin:8px 0 0;padding:0;max-width:720px}
+.linha__i{position:relative;display:flex;gap:20px;padding:0 0 28px}
+.linha__i:last-child{padding-bottom:0}
+.linha__i:not(:last-child)::before{content:"";position:absolute;left:17px;top:40px;bottom:4px;width:2px;background:#E3A33E}
+.linha__n{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#E3A33E;color:#1A2233;font:700 13px/1 var(--fonte-case)}
+.linha__i--final .linha__n{background:#0F4C5C;color:#fff}
+.linha__i>div{padding-top:7px}
+.linha h4{margin:0;font:600 17px/1.3 var(--fonte-case);color:var(--p-titulo)}
+.linha p{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--p-suave)}
+
+/* Prototipagem: mosaico de telas do MVP em fundo cáqui; o botão azul-petróleo se destaca */
+.mosaico{background:#E8B35E}
+.mosaico__telas{position:absolute;inset:0;overflow:hidden}
+.mosaico .img-link img{position:absolute;width:56%;height:auto;object-fit:initial;border-radius:8px;box-shadow:0 24px 50px -18px rgba(60,40,0,.55);transform:none}
+.mosaico .img-link:hover img{transform:none}
+.mosaico .m1{left:4%;top:14%}
+.mosaico .m3{right:4%;top:14%}
+.mosaico .m2{left:22%;top:24%;z-index:1}
+@media (max-width:720px){.mosaico .img-link img{border-radius:4px;box-shadow:0 12px 24px -10px rgba(60,40,0,.5)}}
+.img-link__btn{z-index:2}
+
+/* Board do FigJam inteiro (16:10), com as barras do FigJam visíveis */
+.larga__img--board{aspect-ratio:16/10}
