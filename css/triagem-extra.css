@@ -97,3 +97,4 @@
 
 /* Zoom das telas: contorno e sombra no print, para separar a interface do fundo */
 .zoom__img{border-radius:6px;box-shadow:0 0 0 1px #AEB9C7,0 24px 60px -24px rgba(20,32,58,.45)}
+.guia{background:#E8B35E;box-shadow:0 0 0 100vmax #E8B35E}
