@@ -78,16 +78,22 @@
 .linha h4{margin:0;font:600 17px/1.3 var(--fonte-case);color:var(--p-titulo)}
 .linha p{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--p-suave)}
 
-/* Prototipagem: mosaico de telas do MVP em fundo azul-claro (#CFE3E6) */
-.mosaico{background:#CFE3E6}
+/* Prototipagem: mosaico de telas do MVP em fundo azul-petróleo; botão cáqui */
+.mosaico{background:#0F4C5C}
+.mosaico .img-link__btn{background:#E3A33E;color:#1A2233;box-shadow:0 8px 20px -8px rgba(0,0,0,.55)}
+@media (hover:hover){.mosaico .img-link:hover .img-link__btn{background:#F0B354}}
+.mosaico .img-link:focus-visible .img-link__btn{box-shadow:0 0 0 4px #E3A33E}
 .mosaico__telas{position:absolute;inset:0;overflow:hidden}
-.mosaico .img-link img{position:absolute;width:56%;height:auto;object-fit:initial;border-radius:8px;box-shadow:0 24px 50px -18px rgba(15,60,72,.45);transform:none}
+.mosaico .img-link img{position:absolute;width:56%;height:auto;object-fit:initial;border-radius:8px;box-shadow:0 24px 50px -18px rgba(0,0,0,.55);transform:none}
 .mosaico .img-link:hover img{transform:none}
 .mosaico .m1{left:4%;top:14%}
 .mosaico .m3{right:4%;top:14%}
 .mosaico .m2{left:22%;top:24%;z-index:1}
-@media (max-width:720px){.mosaico .img-link img{border-radius:4px;box-shadow:0 12px 24px -10px rgba(15,60,72,.4)}}
+@media (max-width:720px){.mosaico .img-link img{border-radius:4px;box-shadow:0 12px 24px -10px rgba(0,0,0,.5)}}
 .img-link__btn{z-index:2}
 
 /* Board do FigJam inteiro (16:10), com as barras do FigJam visíveis */
 .larga__img--board{aspect-ratio:16/10}
+
+/* Zoom das telas: contorno e sombra no print, para separar a interface do fundo */
+.zoom__img{border-radius:6px;box-shadow:0 0 0 1px #AEB9C7,0 24px 60px -24px rgba(20,32,58,.45)}
