@@ -103,3 +103,17 @@
 .fluxo-uf .case__rolagem{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;background:#F5F7FA}
 .fluxo-uf .case__rolagem img{width:auto;height:580px;max-width:none}
 @media (max-width:720px){.fluxo-uf .case__rolagem img{height:400px}}
+
+/* O user flow fica sem a faixa escura */
+.case__universo .fluxo-uf{padding:0;margin-top:24px}
+.case__universo .fluxo-uf::before{display:none}
+.case__universo .fluxo-uf .case__quadro{box-shadow:none;border:1px solid #DDE3EC}
+.case__universo .fluxo-uf figcaption,.case__universo .fluxo-uf figcaption span{color:var(--p-suave)}
+
+/* Ideação e User Flow: faixa clara de ponta a ponta */
+.case__universo .fase-destaque{position:relative;isolation:isolate;padding:48px 0 56px;margin:56px 0}
+.case__universo .fase-destaque::before{content:"";position:absolute;inset:0;z-index:-1;clip-path:inset(0 -100vmax);background:#E6F0F1;box-shadow:0 0 0 100vmax #E6F0F1}
+.case__universo .fase-destaque .processo__sub{margin-top:0}
+.case__universo .fase-destaque .fluxo-uf .case__quadro{border-color:#CFDDE0}
+.case__universo .fase-destaque .processo__sub + .case__texto{margin-top:28px}
+@media (max-width:720px){.case__universo .fase-destaque{padding:32px 0 40px;margin:40px 0}}
