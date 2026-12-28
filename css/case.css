@@ -681,3 +681,7 @@ html.zoom-aberto{overflow:hidden}
   .case__universo .legenda .legenda__desenho{margin:0 0 24px -8px;padding:14px 0 4px 8px}
   .case__universo .legenda .legenda__quadro .ampliar{right:0;bottom:4px}
 }
+
+/* "Ir para > Contexto": a seção começa logo abaixo da faixa; para mais perto do topo para a faixa sair da tela */
+#h-contexto{scroll-margin-top:-28px}
+@media (max-width:720px){#h-contexto{scroll-margin-top:-56px}}

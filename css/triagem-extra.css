@@ -117,3 +117,7 @@
 .case__universo .fase-destaque .fluxo-uf .case__quadro{border-color:#CFDDE0}
 .case__universo .fase-destaque .processo__sub + .case__texto{margin-top:28px}
 @media (max-width:720px){.case__universo .fase-destaque{padding:32px 0 40px;margin:40px 0}}
+
+/* "Ir para > Contexto": a seção começa logo abaixo da faixa, então ela para mais perto do topo para a rolagem ficar visível */
+#h-contexto{scroll-margin-top:-28px}
+@media (max-width:720px){#h-contexto{scroll-margin-top:-56px}}
