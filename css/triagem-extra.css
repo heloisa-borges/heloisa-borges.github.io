@@ -118,6 +118,8 @@
 .case__universo .fase-destaque .processo__sub + .case__texto{margin-top:28px}
 @media (max-width:720px){.case__universo .fase-destaque{padding:32px 0 40px;margin:40px 0}}
 
-/* "Ir para > Contexto": a seção começa logo abaixo da faixa, então ela para mais perto do topo para a rolagem ficar visível */
-#h-contexto{scroll-margin-top:-28px}
-@media (max-width:720px){#h-contexto{scroll-margin-top:-56px}}
+
+/* "Ir para": o título de cada seção para a 60 px do topo (44 px no celular) e a faixa sai da tela */
+html{scroll-padding-top:0}
+[id^="h-"]{scroll-margin-top:60px}
+@media (max-width:720px){[id^="h-"]{scroll-margin-top:44px}}
